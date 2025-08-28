@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f2f2f2;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 280px;
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%; /* shift image downward to show hair */
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      margin: 10px 0 5px;
+      font-size: 20px;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .card button {
+      background: #007BFF;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      background: #0056b3;
+    }
+
+    .contact-info {
+      display: none;
+      margin-top: 15px;
+      color: #333;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="anubhav.jpg" alt="Profile Photo">
+    <h2>Anubhav Shrivastava</h2>
+    <p>Web Developer | Learner | Coffee Lover</p>
+    <button onclick="toggleContact()">Contact Me</button>
+    
+    <div class="contact-info" id="contactInfo">
+      <p>Email: anubhav1110@gmail.com</p>
+      <p>Phone: +91 9098981959</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleContact() {
+      const info = document.getElementById("contactInfo");
+      info.style.display = (info.style.display === "block") ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
